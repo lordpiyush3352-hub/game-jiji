@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080a13" />
+  <title>SHADOW CLASH: MULTIVERSE</title>
+</head>
+<body>
+  <div id="game">
+    <div class="topbar">
+      <div class="brand"><span class="brand-mark">SC</span><span>SHADOW CLASH <small>MULTIVERSE</small></span></div>
+      <div class="round-info"><span>RANKED SIMULATION</span><strong id="timer">99</strong><span>ROUND 01</span></div>
+      <button id="pauseBtn" class="pause-btn">Ⅱ</button>
+    </div>
+
+    <section class="hud">
+      <div class="fighter-panel player-panel">
+        <div class="fighter-name"><span>01 / PLAYER</span><strong>VEX</strong><em>VOID STRIKER</em></div>
+        <div class="health-shell"><div id="playerHealth" class="health-fill player-health"></div></div>
+        <div class="meter-shell"><div id="playerMeter" class="meter-fill"></div></div>
+      </div>
+      <div class="versus">VS</div>
+      <div class="fighter-panel enemy-panel">
+        <div class="fighter-name"><span>02 / CPU</span><strong>KAIRA</strong><em>NEON WRAITH</em></div>
+        <div class="health-shell"><div id="enemyHealth" class="health-fill enemy-health"></div></div>
+        <div class="meter-shell"><div id="enemyMeter" class="meter-fill enemy-meter"></div></div>
+      </div>
+    </section>
+
+    <div id="intro" class="intro">
+      <div class="intro-kicker">THE MULTIVERSE IS COLLIDING</div>
+      <h1>ENTER THE<br><span>ARENA</span></h1>
+      <p>One fighter. One rival. No second chances.</p>
+      <button id="startBtn" class="primary-btn">START FIGHT <b>↗</b></button>
+      <small>WASD / ARROWS TO MOVE · J PUNCH · K KICK · L SPECIAL · SPACE BLOCK</small>
+    </div>
+
+    <div id="result" class="result hidden">
+      <span id="resultKicker">MATCH COMPLETE</span>
+      <h2 id="resultTitle">VICTORY</h2>
+      <button id="rematchBtn" class="primary-btn">FIGHT AGAIN ↗</button>
+    </div>
+
+    <div class="bottom-ui">
+      <div class="move-feed" id="moveFeed">SYSTEM READY <span>—</span> WAITING FOR FIGHTER</div>
+      <div class="controls-hint"><kbd>W A S D</kbd> MOVE <kbd>J</kbd> PUNCH <kbd>K</kbd> KICK <kbd>L</kbd> SPECIAL <kbd>SPACE</kbd> BLOCK</div>
+    </div>
+    <div class="mobile-controls">
+      <div class="dpad">
+        <button data-key="w">▲</button><div><button data-key="a">◀</button><button data-key="s">▼</button><button data-key="d">▶</button></div>
+      </div>
+      <div class="action-pad">
+        <button data-key="j">PUNCH</button><button data-key="k">KICK</button><button data-key="l" class="special-btn">SPECIAL</button><button data-key=" ">BLOCK</button>
+      </div>
+    </div>
+    <div class="vignette"></div>
+    <div id="flash" class="flash"></div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
